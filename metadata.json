@@ -1,0 +1,6 @@
+{
+  "name": "مصروف يومي",
+  "description": "تطبيق عربي لتسجيل وتتبع المصاريف اليومية بالصوت مع ملخص مسائي وتذكيرات محلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

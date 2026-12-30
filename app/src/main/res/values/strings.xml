@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">مصروف يومي</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_summary">الملخص</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home -->
+    <string name="today_total_label">إجمالي مصاريف اليوم</string>
+    <string name="expenses_count_format">%1$d مصروف</string>
+    <string name="recent_expenses_title">آخر المصاريف</string>
+    <string name="filter_all">الكل</string>
+    <string name="scope_today">اليوم</string>
+    <string name="scope_week">آخر 7 أيام</string>
+    <string name="quick_manual_add">إضافة يدوية</string>
+    <string name="voice_fab_desc">تسجيل مصروف بالصوت</string>
+    <string name="empty_home_title">لا توجد مصاريف مسجلة اليوم</string>
+    <string name="empty_home_subtitle">اضغط على زر المايكروفون وتحدث مثلاً:\n"دفعت 35 ريال غداء" أو أضف مصروفك يدوياً</string>
+    <string name="delete_expense_title">حذف المصروف</string>
+    <string name="delete_expense_message">هل أنت متأكد من حذف هذا المصروف؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ المصروف</string>
+    <string name="action_update">تحديث المصروف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="try_example_label">جرّب مثالاً سريعاً:</string>
+    <string name="example_phrase_coffee">قهوة 18</string>
+    <string name="example_phrase_fuel">بنزين 95</string>
+    <string name="example_phrase_lunch">غداء مطعم 45</string>
+
+    <!-- Categories -->
+    <string name="category_food">طعام</string>
+    <string name="category_car">سيارة</string>
+    <string name="category_bills">فواتير</string>
+    <string name="category_shopping">تسوق</string>
+    <string name="category_other">أخرى</string>
+
+    <!-- Voice & Manual Entry -->
+    <string name="voice_sheet_title">تسجيل مصروف بالصوت</string>
+    <string name="voice_listening_hint">تحدث الآن… مثلاً: "غداء مطعم 45"</string>
+    <string name="voice_tap_to_speak">اضغط للتحدث مجدداً</string>
+    <string name="voice_stop_listening">إيقاف الاستماع</string>
+    <string name="voice_unavailable_hint">ميزة التعرف الصوتي غير متاحة على هذا الجهاز حالياً. يمكنك كتابة العبارة مباشرة هنا لتحليلها تلقائياً.</string>
+    <string name="voice_permission_denied">نحتاج إذن المايكروفون لتحويل كلامك إلى نص. يمكنك استخدام الإدخال اليدوي أيضاً.</string>
+    <string name="voice_permission_grant">منح الإذن</string>
+    <string name="manual_sheet_title">إضافة مصروف جديد</string>
+    <string name="edit_sheet_title">تعديل المصروف</string>
+    <string name="amount_label">المبلغ</string>
+    <string name="description_label">الوصف (اختياري)</string>
+    <string name="category_label">التصنيف</string>
+    <string name="auto_detected_badge">تصنيف تلقائي</string>
+    <string name="phrase_input_label">اكتب ما صرفته (مثال: بنزين بـ 120)</string>
+    <string name="amount_validation_error">يرجى إدخال مبلغ صحيح أكبر من صفر</string>
+    <string name="switch_to_manual">إدخال يدوي</string>
+
+    <!-- Evening Summary -->
+    <string name="summary_title">الملخص المسائي</string>
+    <string name="summary_total_spent">مجموع مصاريف اليوم</string>
+    <string name="summary_total_date_format">مجموع مصاريف %1$s</string>
+    <string name="summary_where_spent">أين صُرفت الأموال؟</string>
+    <string name="summary_weekly_trend">مقارنة آخر 7 أيام</string>
+    <string name="summary_top_category">أكثر تصنيف</string>
+    <string name="summary_avg_expense">متوسط المصروف</string>
+    <string name="summary_empty_chart">لا توجد مصاريف في هذا اليوم لعرض الرسم البياني</string>
+    <string name="summary_previous_day">اليوم السابق</string>
+    <string name="summary_next_day">اليوم التالي</string>
+    <string name="summary_tap_slice_hint">اضغط على أي جزء في الدائرة لعرض التفاصيل</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_periodic_title">التذكيرات الدورية</string>
+    <string name="settings_periodic_subtitle">تذكير لطيف لتسجيل مصاريفك أولاً بأول (9 ص – 9 م)</string>
+    <string name="settings_interval_label">التكرار</string>
+    <string name="interval_1h">كل ساعة</string>
+    <string name="interval_2h">كل ساعتين</string>
+    <string name="interval_3h">كل 3 ساعات</string>
+    <string name="interval_4h">كل 4 ساعات</string>
+    <string name="settings_evening_title">التنبيه المسائي</string>
+    <string name="settings_evening_subtitle">إشعار يومي يعرض ملخص ما صرفته وأين ذهب</string>
+    <string name="settings_evening_time_label">وقت التنبيه المسائي</string>
+    <string name="settings_test_notification">إرسال إشعار تجريبي</string>
+    <string name="settings_test_sent">تم إرسال الإشعار التجريبي</string>
+    <string name="settings_notif_permission_needed">يلزم منح إذن الإشعارات لتفعيل التذكيرات</string>
+    <string name="settings_currency_title">العملة</string>
+    <string name="settings_storage_title">التخزين المحلي</string>
+    <string name="settings_storage_subtitle">جميع البيانات محفوظة محلياً على هاتفك وتعمل دون إنترنت</string>
+    <string name="settings_stored_count">إجمالي السجلات المحفوظة: %1$d</string>
+    <string name="settings_clear_all">مسح جميع البيانات</string>
+    <string name="settings_clear_confirm_title">مسح جميع المصاريف؟</string>
+    <string name="settings_clear_confirm_message">سيتم حذف كل المصاريف المسجلة نهائياً من قاعدة البيانات المحلية.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_periodic">التذكيرات الدورية للمصاريف</string>
+    <string name="notif_channel_evening">الملخص المسائي اليومي</string>
+    <string name="notif_periodic_title">هل صرفت شيئاً مؤخراً؟</string>
+    <string name="notif_periodic_body">اضغط لتسجيل مصروفك بالصوت في ثوانٍ عبر مصروف يومي.</string>
+    <string name="notif_evening_title">ملخص مصاريفك المسائي</string>
+    <string name="notif_evening_body_amount">مجموع ما صرفته اليوم: %1$s (%2$d مصروف). اضغط لعرض التفاصيل.</string>
+    <string name="notif_evening_body_zero">لم تسجل أي مصاريف اليوم. اضغط لفتح الملخص المسائي.</string>
+</resources>
