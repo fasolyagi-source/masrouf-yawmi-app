@@ -1,0 +1,32 @@
+name: Build Signed Android AAB
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+      - name: Build Release AAB
+        run: ./gradlew bundleRelease
+      - name: Generate Keystore
+        run: |
+          keytool -genkey -v -keystore release.keystore -alias masrouf -keyalg RSA -keysize 2048 -validity 10000 -storepass Masrouf2026 -keypass Masrouf2026 -dname "CN=MasroufYawmi, OU=Dev, O=Masrouf, L=Damascus, S=Damascus, C=SY"
+      - name: Sign AAB
+        run: |
+          jarsigner -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore release.keystore -storepass Masrouf2026 -keypass Masrouf2026 app/build/outputs/bundle/release/app-release.aab masrouf
+      - name: Upload Signed AAB and Keystore
+        uses: actions/upload-artifact@v4
+        with:
+          name: masrouf-yawmi-signed-bundle
+          path: |
+            app/build/outputs/bundle/release/app-release.aab
+            release.keystore
