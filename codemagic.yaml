@@ -1,0 +1,16 @@
+workflows:
+  android-release:
+    name: Build Signed AAB
+    max_build_duration: 30
+    scripts:
+      - name: Grant execute permission
+        script: chmod +x gradlew
+      - name: Build Release AAB
+        script: ./gradlew bundleRelease
+      - name: Generate Keystore and Sign AAB
+        script: |
+          keytool -genkey -v -keystore release.keystore -alias masrouf -keyalg RSA -keysize 2048 -validity 10000 -storepass Masrouf2026 -keypass Masrouf2026 -dname "CN=MasroufYawmi, OU=Dev, O=Masrouf, L=Damascus, S=Damascus, C=SY"
+          jarsigner -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore release.keystore -storepass Masrouf2026 -keypass Masrouf2026 app/build/outputs/bundle/release/app-release.aab masrouf
+    artifacts:
+      - app/build/outputs/bundle/release/app-release.aab
+      - release.keystore
